@@ -1,0 +1,6 @@
+@Db_HostAddress = http://localhost:5181
+
+GET {{Db_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
